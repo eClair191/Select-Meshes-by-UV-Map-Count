@@ -75,10 +75,7 @@ Skipped 5 non-mesh object(s)
 ======================================================================
 ```
 
-## Requirements
-
-- Blender 4.5.0 or higher
-- Works only with mesh objects
+Tested in Blender 4.5.3
 
 **Development Note:** This addon was developed with the assistance of AI.
 
